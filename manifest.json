@@ -1,0 +1,9 @@
+{
+    "package": "9999999999",
+    "name": "Jump to Field",
+    "version": "3.0.0",
+    "description": "Quickly jump to any field in the note editor with a dialog, toolbar button, and configurable shortcut.",
+    "author": "Joan Eliot",
+    "minAnkiVersion": "2.1.50",
+    "ankiwebId": null
+}
