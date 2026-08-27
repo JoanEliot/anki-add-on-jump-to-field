@@ -1,5 +1,5 @@
 {
-    "package": "9999999999",
+    "package": "jump_to_field",
     "name": "Jump to Field",
     "version": "3.0.0",
     "description": "Quickly jump to any field in the note editor with a dialog, toolbar button, and configurable shortcut.",
