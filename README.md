@@ -1,4 +1,5 @@
-# Jump to Field Add‑on for Anki (github repository: JoanEliot/anki-add-on-jump-to-field)
+# Jump to Field Add‑on for Anki 
+(github repository: JoanEliot/anki-add-on-jump-to-field)
 
 This add‑on for Anki ca. 2026 lets you quickly and directly navigate to any field in the note editor, whether you are adding a new note or editing an existing one in the Browser. It's extremely helpful if your note types have (too) many fields, but has no value for note types that have fewer than maybe 10 fields.
 
@@ -17,7 +18,7 @@ Jump to Field works by displaying a pop-up when you're in Browse or the Add wind
 
 1. Download the `jump_to_field` folder.
 2. Place it in your Anki add‑ons folder:
-   - **Windows**: `%APPDATA%\Anki2\addons21\`
+   - **Windows**: `%APPDATA%\Anki2\addons21\` (path to `addons21` will be different in portable installations)
    - **macOS**: `~/Library/Application Support/Anki2/addons21/`
    - **Linux**: `~/.local/share/Anki2/addons21/`
 3. Restart Anki.
